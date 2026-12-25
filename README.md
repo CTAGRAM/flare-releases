@@ -11,12 +11,14 @@ the same way. No account, no cloud, nothing leaves your Wi‑Fi.
 
 ## Download
 
-Grab the newest build from the **[Releases](../../releases/latest)** page.
+Grab the newest build from the **[Releases](../../releases/latest)** page. That is
+the only official place to download Flare: if you got a file from anywhere
+else, or its version isn’t listed there, don’t run it.
 
 | Device | File |
 | --- | --- |
 | **Android** phone | `Flare-<version>-android.apk` |
-| **iPhone** | Not on the App Store yet. See *iPhone* below. |
+| **iPhone** | Not available yet. See *iPhone* below. |
 | **macOS** (Apple Silicon) | `Flare-<version>-mac-arm64.dmg` |
 | **macOS** (Intel) | `Flare-<version>-mac-x64.dmg` |
 | **Windows** 10 / 11 (64‑bit) | `Flare-Setup-<version>-win-x64.exe` (installer) or `Flare-Portable-<version>-win-x64.exe` (no install) |
@@ -27,9 +29,9 @@ Grab the newest build from the **[Releases](../../releases/latest)** page.
 **Android** — open the `.apk` on your phone and allow installing from this
 source if asked. Flare asks for nothing but the local network.
 
-**iPhone** — the iOS build has to go through Apple. Until it is on TestFlight,
-you can run it with the free [Expo Go](https://apps.apple.com/app/expo-go/id982107779)
-app: ask the developer for the project link, or build it yourself with Xcode.
+**iPhone** — there is no version you can install yet. It has to go through
+Apple first; when a TestFlight link is ready, it will be here. (Expo Go no
+longer opens other people’s projects on iPhone, so it can’t be used for this.)
 
 **macOS** — open the `.dmg` and drag Flare to Applications. The build is not
 notarised with Apple yet, so the first launch is blocked:
@@ -50,8 +52,18 @@ signature) or run the Terminal command above.
 
 Flare lives in the menu bar (the little phone‑with‑a‑flare icon).
 
-**Windows** — run the installer. SmartScreen may show “Windows protected your
-PC” because the build is not code‑signed: click **More info → Run anyway**.
+**Windows** — run the installer. The build is not code‑signed yet, so Windows
+may stop it:
+
+- **“Windows protected your PC”** (SmartScreen): click **More info → Run
+  anyway**.
+- **Smart App Control** (some Windows 11 PCs) will probably block it, and
+  Windows has no way to allow a single app. The safest choice is to wait for a
+  signed build. Flare only runs there with Smart App Control turned off
+  (**Windows Security → App & browser control → Smart App Control settings**),
+  which lowers protection for the whole PC. An up‑to‑date Windows 11 lets you
+  turn it back on.
+
 Flare lives in the system tray.
 
 **Linux** — `chmod +x Flare-*.AppImage && ./Flare-*.AppImage`, or
